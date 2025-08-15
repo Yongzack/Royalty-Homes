@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royalty Homes Kapenguria</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Royalty Homes</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#properties">Properties</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="menu-btn">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <h1>Welcome to Serene & Classy Homes</h1>
+            <p>Discover a curated selection of elegant, comfortable and modern homes designed to suit your lifestyle. <br>
+            At Royalty Homes, we combine serene environments with classy finishes to give you the perfect place to live, relax and thrive.
+            </p>
+            <a href="#properties" class="cta-btn">View Properties</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>At Royalty Homes, we believe a home should be more than just four walls — it should be a retreat where comfort, style, and convenience blend seamlessly. Nestled in a serene environment, we offer an unmatched living experience for those who appreciate elegance and tranquility.</p>
+                <p>Our spaces are thoughtfully designed to provide both relaxation and functionality, whether you're staying for a night, a week, or longer. Each home is kept cozy and spotless through our daily housekeeping service, ensuring you can enjoy a fresh and inviting atmosphere every day.</p>
+            </div>
+        </div>
+        
+        <!-- Add these buttons to the slideshow section -->
+        <div class="property-slideshow">
+            <div class="slide-container">
+                <img src="images/Picture4.png" class="slide" alt="Property Image 1">
+                <img src="images/Picture9.jpg" class="slide" alt="Property Image 2">
+                <img src="images/Picture5.jpg" class="slide" alt="Property Image 3">
+                <img src="images/Picture11.jpg" class="slide" alt="Property Image 4">
+                <img src="images/Picture8.jpg" class="slide" alt="Property Image 5">
+                <img src="images/Picture10.jpg" class="slide" alt="Property Image 6">
+            </div>
+            <button class="slide-btn prev" onclick="prevSlide()">❮</button>
+            <button class="slide-btn next" onclick="nextSlide()">❯</button>
+        </div>
+        
+        <!-- Update the facilities section with correct images -->
+        <div class="facilities">
+            <h3>Extra Facilities</h3>
+            <div class="facilities-grid">
+                <div class="facility">
+                    <img src="images/Picture7.jpg" alt="WiFi">
+                    <span><i class="fas fa-wifi"></i> WiFi</span>
+                </div>
+                <div class="facility">
+                    <img src="images/Picture6.jpg" alt="Bonfire Area">
+                    <span><i class="fas fa-fire"></i> Bonfire Area</span>
+                </div>
+                <div class="facility">
+                    <img src="images/Picture11.jpg" alt="Meat Grills">
+                    <span><i class="fas fa-utensils"></i> Meat Grills</span>
+                </div>
+                <div class="facility">
+                    <img src="images/Picture5.jpg" alt="Gazebo">
+                    <span><i class="fas fa-umbrella-beach"></i> Gazebo</span>
+                </div>
+                <div class="facility">
+                    <img src="images/Picture8.jpg" alt="Outdoor Chilling">
+                    <span><i class="fas fa-couch"></i> Outdoor Chilling</span>
+                </div>
+                <div class="facility">
+                    <img src="images/Picture10.jpg" alt="Study Desk">
+                    <span><i class="fas fa-desk"></i> Study Desk</span>
+                </div>
+                <div class="facility">
+                    <img src="images/Picture12.jpg" alt="Daily House Cleaning">
+                    <span><i class="fas fa-broom"></i> Daily House Cleaning</span>
+                </div>
+                <div class="facility">
+                    <img src="images/picture13.jpg" alt="Ample parking space">
+                    <span><i class="fas fa-parking"></i> Ample Parking Space</span>
+                </div>
+            </div>
+        </div>
+        <div class="mission-vision">
+            <div class="mission">
+                <h3>Our Mission</h3>
+                <p>To create warm, stylish, and functional living spaces where guests can relax, connect, and feel truly at home, while enjoying exceptional hospitality and modern comforts.</p>
+            </div>
+            <div class="vision">
+                <h3>Our Vision</h3>
+                <p>To be the preferred choice for serene and classy living experiences, recognized for our commitment to quality, comfort, and unforgettable stays.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="properties" class="properties">
+        <h2>Our Properties</h2>
+        <div class="property-grid">
+            <div class="property-card" data-property-id="1">
+                <div class="property-image" style="background-image: url(images/Picture4.png);"></div>
+                <div class="property-info">
+                    <h3>4 Bedroom Unit</h3>
+                    <p>Spacious Family Home</p>
+                   
+                </div>
+            </div>
+            <div class="property-card" data-property-id="2">
+                <div class="property-image" style="background-image: url(images/Picture9.jpg);"></div>
+                <div class="property-info">
+                    <h3>2 Bedroom Unit</h3>
+                    <p>Modern Living Space</p>
+                    
+                </div>
+            </div>
+            <div class="property-card" data-property-id="3">
+                <div class="property-image" style="background-image: url(images/Picture2.png);"></div>
+                <div class="property-info">
+                    <h3>Servant Quarter</h3>
+                    <p>2 Comfortable Rooms</p>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="airbnb" class="airbnb">
+        <h2>For Airbnb </h2>
+        <div class="airbnb-content">
+            <div class="airbnb-image">
+                <img src="images/Picture1.png" alt="Airbnb Location">
+            </div>
+            <div class="airbnb-info">
+                <h3>Elgon View Estate</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 0.6km from Makutano CBD</p>
+                <div class="airbnb-contact">
+                    <p><i class="fas fa-phone"></i> <a href="tel:0790467984">0790467984</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:royaltyhomeskapenguria@gmail.com">royaltyhomeskapenguria@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 style="color: #2a3b4c; text-shadow: 2px 2px 4px rgba(0,0,0,0.1);">Contact Us</h2>
+        <div class="contact-info">
+            <a href="tel:0714612134" class="contact-link">
+                <i class="fas fa-phone"></i>
+                0714612134
+            </a>
+            <a href="mailto:royalhomes0@gmail.com" class="contact-link">
+                <i class="fas fa-envelope"></i>
+                royalhomes0@gmail.com
+            </a>
+            <a href="https://www.instagram.com/roya_tyhomes" class="contact-link">
+                <i class="fab fa-instagram"></i>
+                @roya_tyhomes
+            </a>
+            <a href="https://www.tiktok.com/@royalty.homes8" class="contact-link">
+                <i class="fab fa-tiktok"></i>
+                @royalty.homes8
+            </a>
+        </div>
+        <div class="location-info" style="margin-top: 20px; text-align: center;">
+            <h3 style="color: #c17817; margin-bottom: 10px;">Location</h3>
+            <p>Kapenguria, West Pokot County<br>
+            Cereal road along New Deliverence road<br>
+            Eldoret-Kisumu road opp Eldoret polytechnic</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Royal Homes Kapenguria. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
